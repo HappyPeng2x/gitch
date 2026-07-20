@@ -1,0 +1,14 @@
+This repository's content is derived from UniDic (unidic-cwj), distributed by the National Institute
+for Japanese Language and Linguistics (NINJAL) <https://clrd.ninjal.ac.jp/unidic/> under your choice of
+any of the following three licenses:
+
+  - the GNU General Public License, version 2.0 (see licenses/GPL-2.0.txt)
+  - the GNU Lesser General Public License, version 2.1 (see licenses/LGPL-2.1.txt)
+  - the 3-Clause BSD License (see licenses/BSD-3-Clause.txt)
+
+This is UniDic's own triple-license choice, unmodified by SumatoraIndex; see
+https://clrd.ninjal.ac.jp/unidic/faq.html for NINJAL's licensing FAQ.
+
+A future curated pitch-accent overlay (see pitch-to-git.py in SumatoraIndex) may add original content
+on top of the UniDic-derived data; that content's license will be decided and documented separately
+when it is first added, rather than assumed to inherit UniDic's terms.
